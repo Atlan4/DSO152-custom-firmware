@@ -1,0 +1,4 @@
+../Src/flashw.c:8:13:wait	0	static
+../Src/flashw.c:4:13:unlock	0	static
+../Src/flashw.c:10:5:flash_erase_page	8	static
+../Src/flashw.c:23:5:flash_program	24	static

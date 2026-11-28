@@ -1,0 +1,17 @@
+../Src/usbd.c:33:13:pma_write	12	static
+../Src/usbd.c:52:13:ep_stat_tx	0	static
+../Src/usbd.c:53:13:ep_stat_rx	0	static
+../Src/usbd.c:78:13:ep0_chunk	16	static
+../Src/usbd.c:86:13:ep0_in	8	static
+../Src/usbd.c:94:13:ep0_ack	8	static
+../Src/usbd.c:95:13:ep0_stall	8	static
+../Src/usbd.c:56:13:ep_dtog_clear.constprop	0	static
+../Src/usbd.c:42:13:pma_read.constprop	12	static
+../Src/usbd.c:148:6:usb_init	24	static
+../Src/usbd.c:162:6:usb_shutdown	0	static
+../Src/usbd.c:169:10:usb_dbg2	0	static
+../Src/usbd.c:170:10:usb_dbg	0	static
+../Src/usbd.c:171:5:usb_tx_ready	0	static
+../Src/usbd.c:172:6:usb_stall_in	0	static
+../Src/usbd.c:173:6:usb_send	8	static
+../Src/usbd.c:181:6:usb_poll	24	static

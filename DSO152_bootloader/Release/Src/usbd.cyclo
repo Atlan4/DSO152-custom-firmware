@@ -1,0 +1,17 @@
+../Src/usbd.c:33:13:pma_write	3
+../Src/usbd.c:52:13:ep_stat_tx	1
+../Src/usbd.c:53:13:ep_stat_rx	1
+../Src/usbd.c:78:13:ep0_chunk	1
+../Src/usbd.c:86:13:ep0_in	1
+../Src/usbd.c:94:13:ep0_ack	1
+../Src/usbd.c:95:13:ep0_stall	1
+../Src/usbd.c:56:13:ep_dtog_clear.constprop	3
+../Src/usbd.c:42:13:pma_read.constprop	3
+../Src/usbd.c:148:6:usb_init	2
+../Src/usbd.c:162:6:usb_shutdown	1
+../Src/usbd.c:169:10:usb_dbg2	6
+../Src/usbd.c:170:10:usb_dbg	1
+../Src/usbd.c:171:5:usb_tx_ready	2
+../Src/usbd.c:172:6:usb_stall_in	1
+../Src/usbd.c:173:6:usb_send	1
+../Src/usbd.c:181:6:usb_poll	40

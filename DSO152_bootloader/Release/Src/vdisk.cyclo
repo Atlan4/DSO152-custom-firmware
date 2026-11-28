@@ -1,0 +1,12 @@
+../Src/vdisk.c:16:17:get32	1
+../Src/vdisk.c:50:13:setbit	1
+../Src/vdisk.c:122:12:all_written	4
+../Src/vdisk.c:130:13:finalize	6
+../Src/vdisk.c:20:6:vdisk_init	1
+../Src/vdisk.c:40:6:vdisk_read	5
+../Src/vdisk.c:113:6:vdisk_write	30
+../Src/vdisk.c:139:6:vdisk_poll	11
+../Src/vdisk.c:154:5:vdisk_state	1
+../Src/vdisk.c:155:10:vdisk_bytes	1
+../Src/vdisk.c:156:10:vdisk_total	2
+../Src/vdisk.c:158:10:vdisk_dbg	4

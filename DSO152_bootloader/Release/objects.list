@@ -1,0 +1,8 @@
+"./Src/flashw.o"
+"./Src/font5x7.o"
+"./Src/lcd.o"
+"./Src/main.o"
+"./Src/msc.o"
+"./Src/startup.o"
+"./Src/usbd.o"
+"./Src/vdisk.o"

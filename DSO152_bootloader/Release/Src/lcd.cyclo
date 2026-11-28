@@ -1,0 +1,10 @@
+../Src/lcd.c:25:13:wr	1
+../Src/lcd.c:32:13:cmd	1
+../Src/lcd.c:39:13:cmd_args	2
+../Src/lcd.c:18:6:lcd_put	1
+../Src/lcd.c:45:6:lcd_window	1
+../Src/lcd.c:52:6:lcd_fill	4
+../Src/lcd.c:61:6:lcd_backlight	2
+../Src/lcd.c:66:6:lcd_init	1
+../Src/lcd.c:100:6:lcd_str	8
+../Src/lcd.c:118:6:lcd_str16	6

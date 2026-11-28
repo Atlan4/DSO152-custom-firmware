@@ -1,0 +1,12 @@
+../Src/vdisk.c:16:17:get32	0	static
+../Src/vdisk.c:50:13:setbit	0	static
+../Src/vdisk.c:122:12:all_written	8	static
+../Src/vdisk.c:130:13:finalize	16	static
+../Src/vdisk.c:20:6:vdisk_init	8	static
+../Src/vdisk.c:40:6:vdisk_read	8	static
+../Src/vdisk.c:113:6:vdisk_write	32	static
+../Src/vdisk.c:139:6:vdisk_poll	24	static
+../Src/vdisk.c:154:5:vdisk_state	0	static
+../Src/vdisk.c:155:10:vdisk_bytes	0	static
+../Src/vdisk.c:156:10:vdisk_total	0	static
+../Src/vdisk.c:158:10:vdisk_dbg	0	static

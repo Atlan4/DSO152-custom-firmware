@@ -1,0 +1,9 @@
+../Src/msc.c:11:17:le32	1
+../Src/msc.c:18:13:finish	1
+../Src/msc.c:21:13:respond	2
+../Src/msc.c:19:13:fail.constprop	3
+../Src/msc.c:16:6:msc_reset	1
+../Src/msc.c:15:6:msc_init	1
+../Src/msc.c:63:6:msc_out	25
+../Src/msc.c:82:6:msc_poll	8
+../Src/msc.c:102:10:msc_dbg	4
