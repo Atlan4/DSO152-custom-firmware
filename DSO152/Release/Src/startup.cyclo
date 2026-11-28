@@ -1,0 +1,16 @@
+../Src/startup.c:27:6:Default_Handler	1
+../Src/startup.c:13:6:SysTick_Handler	1
+../Src/startup.c:52:6:Reset_Handler	11
+../Src/startup.c:9:7:memcpy	2
+../Src/startup.c:10:7:memset	2
+../Src/startup.c:16:5:_close	1
+../Src/startup.c:17:5:_lseek	1
+../Src/startup.c:18:5:_read	1
+../Src/startup.c:19:5:_write	1
+../Src/startup.c:20:5:_fstat	1
+../Src/startup.c:21:5:_isatty	1
+../Src/startup.c:22:5:_getpid	1
+../Src/startup.c:23:5:_kill	1
+../Src/startup.c:24:6:_exit	1
+../Src/startup.c:25:7:_sbrk	1
+../Src/startup.c:50:6:delay_ms	2

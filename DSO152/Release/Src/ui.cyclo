@@ -1,0 +1,13 @@
+../Src/ui.c:20:14:cat	2
+../Src/ui.c:21:12:slen	1
+../Src/ui.c:23:12:tok	1
+../Src/ui.c:30:13:item	12
+../Src/ui.c:45:6:ui_init	3
+../Src/ui.c:55:6:ui_plot	15
+../Src/ui.c:81:6:ui_markers	6
+../Src/ui.c:98:6:ui_status	14
+../Src/ui.c:136:6:ui_meas	4
+../Src/ui.c:182:6:ui_message	1
+../Src/ui.c:192:6:ui_title	1
+../Src/ui.c:199:6:ui_row	2
+../Src/ui.c:175:6:ui_row2	1

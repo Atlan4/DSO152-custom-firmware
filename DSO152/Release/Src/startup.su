@@ -1,0 +1,16 @@
+../Src/startup.c:27:6:Default_Handler	0	static
+../Src/startup.c:13:6:SysTick_Handler	0	static
+../Src/startup.c:52:6:Reset_Handler	8	static
+../Src/startup.c:9:7:memcpy	8	static
+../Src/startup.c:10:7:memset	0	static
+../Src/startup.c:16:5:_close	0	static
+../Src/startup.c:17:5:_lseek	0	static
+../Src/startup.c:18:5:_read	0	static
+../Src/startup.c:19:5:_write	0	static
+../Src/startup.c:20:5:_fstat	0	static
+../Src/startup.c:21:5:_isatty	0	static
+../Src/startup.c:22:5:_getpid	0	static
+../Src/startup.c:23:5:_kill	0	static
+../Src/startup.c:24:6:_exit	0	static
+../Src/startup.c:25:7:_sbrk	0	static
+../Src/startup.c:50:6:delay_ms	0	static

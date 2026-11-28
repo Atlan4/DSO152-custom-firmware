@@ -1,0 +1,4 @@
+../Src/battery.c:3:10:battery_mv_from_raw	0	static
+../Src/battery.c:18:9:battery_percent_from_mv	12	static
+../Src/battery.c:33:10:battery_filter_mv	0	static
+../Src/battery.c:41:9:battery_display_percent	0	static

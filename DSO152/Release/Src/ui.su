@@ -1,0 +1,13 @@
+../Src/ui.c:20:14:cat	0	static
+../Src/ui.c:21:12:slen	0	static
+../Src/ui.c:23:12:tok	24	static
+../Src/ui.c:30:13:item	112	static
+../Src/ui.c:45:6:ui_init	24	static
+../Src/ui.c:55:6:ui_plot	48	static
+../Src/ui.c:81:6:ui_markers	32	static
+../Src/ui.c:98:6:ui_status	152	static
+../Src/ui.c:136:6:ui_meas	272	static
+../Src/ui.c:182:6:ui_message	32	static
+../Src/ui.c:192:6:ui_title	24	static
+../Src/ui.c:199:6:ui_row	32	static
+../Src/ui.c:175:6:ui_row2	40	static

@@ -1,0 +1,7 @@
+../Src/flashcal.c:5:17:checksum	2
+../Src/flashcal.c:36:13:fwait	2
+../Src/flashcal.c:12:6:cal_defaults_user	2
+../Src/flashcal.c:19:6:cal_defaults	2
+../Src/flashcal.c:28:5:cal_load	3
+../Src/flashcal.c:40:6:cal_save_status	1
+../Src/flashcal.c:68:5:cal_save	8

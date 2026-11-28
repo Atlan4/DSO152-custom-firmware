@@ -1,0 +1,9 @@
+../Src/buttons.c:14:6:power_hold	0	static
+../Src/buttons.c:21:6:power_off	0	static
+../Src/buttons.c:23:6:buttons_init	24	static
+../Src/buttons.c:35:6:buttons_tick	36	static
+../Src/buttons.c:56:6:buttons_poll	0	static
+../Src/buttons.c:57:5:btn_down	0	static
+../Src/buttons.c:58:5:btn_pressed	0	static
+../Src/buttons.c:59:5:btn_short	0	static
+../Src/buttons.c:60:5:btn_long	0	static

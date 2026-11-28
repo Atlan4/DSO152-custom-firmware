@@ -1,0 +1,15 @@
+../Src/dsp.c:165:14:put	0	static
+../Src/dsp.c:166:14:putu	40	static
+../Src/dsp.c:4:10:dsp_isqrt64	20	static
+../Src/dsp.c:15:5:dsp_find_trigger	20	static
+../Src/dsp.c:29:6:dsp_analyze	112	static
+../Src/dsp.c:86:9:dsp_counts_to_mv	8	static
+../Src/dsp.c:91:5:dsp_y	0	static
+../Src/dsp.c:136:5:dsp_interp_sinc	20	static
+../Src/dsp.c:150:5:dsp_interp	8	static
+../Src/dsp.c:157:6:fmt_uint	40	static
+../Src/dsp.c:175:6:fmt_volt	16	static
+../Src/dsp.c:186:6:fmt_freq	24	static
+../Src/dsp.c:196:6:fmt_time	16	static
+../Src/dsp.c:205:6:fmt_pct10	16	static
+../Src/dsp.c:213:6:fmt_vdiv	8	static
